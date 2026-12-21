@@ -6,7 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub;Aspiring+Software+Engineer;Computer+Science+Student;AI+and+Robotics+Enthusiast;Building+One+Project+at+a+Time"/>
 </p>
 <p align="center">
-  <img src="./E77FB519-A6B1-4FEE-BD97-BE2EA365CF1D.gif" width="230" alt="Animated Robot"/>
+  <img src="./wave.svg" width="250" alt="Animated Robot"/>
 </p>
 
 <h2 align="center">🤝 Let's Connect</h2>
