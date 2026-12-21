@@ -133,10 +133,4 @@ surroundings, make decisions and navigate independently.
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7928CA,50:007CF0,100:0D1117&height=120&section=footer"/>
-## 📈 Contribution Activity
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=diwakar113raja&theme=tokyo-night&hide_border=true" width="100%"/>
-
----
-
-<h3 align="center">Learn • Build • Innovate 🚀</h3>
