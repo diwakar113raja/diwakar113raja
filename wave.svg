@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" width="360" height="260" role="img" aria-label="A silver robot waves with a cyan smile">
+<defs>
+<linearGradient id="metal" x2=".35" y2="1"><stop stop-color="#fff"/><stop offset=".55" stop-color="#cbeaff"/><stop offset="1" stop-color="#8491eb"/></linearGradient>
+<linearGradient id="edge"><stop stop-color="#00dcff"/><stop offset="1" stop-color="#9251ff"/></linearGradient>
+<linearGradient id="glass" x2=".4" y2="1"><stop stop-color="#243b68"/><stop offset="1" stop-color="#07132e"/></linearGradient>
+<path id="spark" d="M0-11Q1-1 9 0Q1 1 0 11Q-1 1-9 0Q-1-1 0-11" fill="#29d9ff"/>
+</defs>
+
+<ellipse cx="156" cy="239" rx="69" ry="5" fill="#566edb" opacity=".24"/>
+<use href="#spark" x="44" y="117"/><use href="#spark" x="236" y="36"/><use href="#spark" x="298" y="178"/>
+<g class="float" stroke="#132553" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><animateTransform attributeName="transform" type="translate" values="0 0;0 -13;0 0" dur="2.4s" repeatCount="indefinite"/>
+<g class="hand"><animateTransform attributeName="transform" type="rotate" values="0 216 173;15 216 173;-14 216 173;15 216 173;-14 216 173;0 216 173;0 216 173;0 216 173" dur="2.8s" repeatCount="indefinite"/>
+<path d="M199 168Q245 196 267 135" fill="none" stroke-width="22"/>
+<path d="M199 168Q245 196 267 135" fill="none" stroke="url(#edge)" stroke-width="12"/>
+<g transform="rotate(13 270 120)">
+<path fill="url(#metal)" d="M248 129L232 111Q229 98 241 102L250 109V83Q256 72 263 83V99 74Q271 63 277 75V99 81Q285 72 291 82V117Q290 144 268 144Q255 144 248 129Z"/>
+<circle cx="270" cy="118" r="9" fill="#12dfff"/>
+</g>
+<path d="M306 81l11-9m-8 26 15-1" stroke="#865bff" stroke-width="5"/>
+</g>
+<path fill="url(#metal)" d="M113 153Q75 148 71 195Q79 219 96 202L120 168Z"/>
+<rect x="132" y="128" width="46" height="39" rx="12" fill="#27376c"/>
+<path d="M102 175Q98 151 129 151H182Q214 150 210 175L200 207Q196 225 156 225Q117 225 112 207Z" fill="url(#metal)"/>
+<rect x="120" y="166" width="71" height="37" rx="13" fill="url(#glass)"/>
+<path d="M142 178l-8 7 8 6m27-13 8 7-8 6m-10-15-7 17" stroke="#3aeaff" fill="none"/>
+<path d="M154 60V35" stroke-width="7"/><circle cx="154" cy="31" r="10" fill="#22e7ff"/>
+<rect x="63" y="83" width="184" height="42" rx="16" fill="url(#edge)"/>
+<rect x="76" y="51" width="158" height="101" rx="45" fill="url(#metal)"/>
+<rect x="88" y="65" width="134" height="74" rx="33" fill="url(#glass)" stroke="url(#edge)"/>
+<g class="eyes" stroke="none" fill="#3ef7ff"><rect x="115" y="87" width="14" height="25" rx="7"><animate attributeName="height" values="25;25;3;3;25;25" keyTimes="0;.35;.41;.56;.62;1" dur="2s" repeatCount="indefinite"/><animate attributeName="y" values="87;87;98;98;87;87" keyTimes="0;.35;.41;.56;.62;1" dur="2s" repeatCount="indefinite"/></rect><rect x="181" y="87" width="14" height="25" rx="7"><animate attributeName="height" values="25;25;3;3;25;25" keyTimes="0;.35;.41;.56;.62;1" dur="2s" repeatCount="indefinite"/><animate attributeName="y" values="87;87;98;98;87;87" keyTimes="0;.35;.41;.56;.62;1" dur="2s" repeatCount="indefinite"/></rect></g>
+<path d="M144 115q11 12 22 0" fill="none" stroke="#44ecff"/>
+<path d="M106 117h10m78 0h10" stroke="#ac8bff"/>
+</g></svg>
