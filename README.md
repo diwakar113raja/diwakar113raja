@@ -1,3 +1,21 @@
+
+<div align="center">
+
+# DIWAKAR KHADKA
+
+<a href="https://diwakar113raja.github.io/diwakar113raja/portrait.html">
+  <img src="./portrait.gif" width="450" alt="Interactive 3D Portrait"/>
+</a>
+
+### ◈ INTERACTIVE 3D PORTRAIT ◈
+
+[Explore Interactive Portrait](https://diwakar113raja.github.io/diwakar113raja/portrait.html)
+
+*Tap the portrait and tilt your phone.*
+
+</div>
+
+
 <p align="center">
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:007CF0,100:7928CA&height=220&section=header&text=Diwakar%20Khadka&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Computer%20Science%20%7C%20AI%20%7C%20Robotics&descAlignY=58&descSize=18"/>
 </p>
